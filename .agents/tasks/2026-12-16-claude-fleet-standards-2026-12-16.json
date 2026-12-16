@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-16-claude-fleet-standards-2026-12-16",
+  "provider": "claude",
+  "status": "complete",
+  "branch": "agent/claude/2026-12-16-fleet-standards-2026-12-16",
+  "worktree": "../forge-site-wt-2026-12-16-fleet-standards-2026-12-16",
+  "base_commit": "545a391",
+  "objective": "Close the 2026-12-16 fleet standards gaps: a lint check that gates the land, the README glyph, a root context index, a declared product class.",
+  "owned_paths": [
+    "tools",
+    "tests",
+    "CONTEXT.md",
+    "README.md",
+    ".intent/INTENT.md",
+    ".gitignore",
+    ".agents/repository-policy.json"
+  ],
+  "started": "2026-12-16T12:29:00-05:00",
+  "handoff": ".agents/handoffs/2026-12-16-claude-fleet-standards-2026-12-16.md",
+  "landed": "2026-12-16T12:34:24-05:00"
+}
